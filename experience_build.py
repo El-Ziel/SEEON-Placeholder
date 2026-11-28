@@ -62,7 +62,7 @@ def page(lang):
 <div class="wrap">
   <header>
     <a class="mark" href="{t['home']}">SEEON</a>
-    <div class="top"><span class="langs">{sw}</span><a class="topbook" href="{BOOK}" target="_blank" rel="noopener" data-book>{t['topbook']}</a></div>
+    <div class="top"><a class="faq-link" href="{'/faq/' if lang=='en' else '/de/faq/'}">FAQ</a><span class="langs">{sw}</span><a class="topbook" href="{BOOK}" target="_blank" rel="noopener" data-book>{t['topbook']}</a></div>
   </header>
   <p class="sim">{t['sim']}</p>
   <nav class="tabs" role="tablist" aria-label="{t['scenes']}" id="tabs"></nav>
@@ -120,8 +120,8 @@ def page(lang):
     <button type="button" class="consent-link" data-consent-open>{t['cookies']}</button>
   </footer>
 </div>
-<script src="/experience/data.{lang}.js?v=1"></script>
-<script src="/experience/game.js?v=1"></script>
+<script src="/experience/data.{lang}.js?v=2"></script>
+<script src="/experience/game.js?v=2"></script>
 </body>
 </html>
 '''

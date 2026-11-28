@@ -90,6 +90,9 @@ MENU_CSS = '''
 .lang-menu li a:hover{background:#f4f5f8;color:#111}
 .lang-menu li a[aria-current]{color:#405e8d;font-weight:700}
 @media (max-width:900px){.nav .lang-menu ul{left:0;right:auto}}
+.faq-link{display:inline-flex!important;align-items:center;min-height:34px;padding:0 14px!important;border:1px solid #405e8d!important;border-radius:4px;background:#405e8d!important;color:#fff!important;font-weight:700;font-size:.9rem;letter-spacing:.03em;text-decoration:none!important;white-space:nowrap}
+.faq-link:hover{background:#344d75!important;color:#fff!important}
+.lang-switcher{display:flex;align-items:center;gap:8px}
 h1,h2,h3,p,li,a,strong,span{hyphens:manual;-webkit-hyphens:manual}
 h1,h2,h3{text-wrap:balance}
 .hero > .wrap,.hero-copy,.privacy-points li,.cta > div,.differentiator > *{min-width:0}
@@ -131,14 +134,17 @@ def add_chrome(s, lang, page):
             ('name','twitter:card','summary_large_image'), ('name','twitter:image','https://seeon.io/og-image.jpg')]
     for k, v, c in tags:
         m = s.new_tag('meta'); m[k] = v; m['content'] = c; s.head.append(m)
+    for el in s.select('a.faq-link'): el.decompose()
+    faq = BeautifulSoup(f'<a class="faq-link" data-noi18n href="{"/de/faq/" if lang == "de" else "/faq/"}">FAQ</a>', 'html.parser')
     menu = BeautifulSoup(menu_html(lang, page), 'html.parser')
     if page == 'home':
         sw = s.select_one('.lang-switcher')
         for b in sw.select('.lang-btn'): b.decompose()
         for sp in sw.find_all('span', recursive=False): sp.decompose()
+        sw.insert(0, faq)
         sw.append(menu)
     else:
-        s.select_one('header.topbar nav.nav').append(menu)
+        nav = s.select_one('header.topbar nav.nav'); nav.append(faq); nav.append(menu)
 
 def localize_links(s, lang, page):
     for el in s.find_all(['a','img','source','link','script']):
