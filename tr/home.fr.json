@@ -25,5 +25,21 @@
  "33": "SEEON par contexte",
  "toastSignal": "Vous avez trouvé un signal discret.",
  "toastCloser": "Plus proche qu'il n'y paraît.",
- "34": "Essayez vous-même : trouvez les trois →"
+ "34": "Essayez vous-même : trouvez les trois →",
+ "35": "En voyage d'affaires, votre prochain partenaire se trouve peut-être à <span class=\"highlight-trigger\" id=\"thirty-trigger\">30 mètres</span> : sur un salon, dans le salon de l'aéroport, à l'hôtel.",
+ "36": "SEEON vous aide à découvrir les professionnels proches qui ont choisi d'être visibles et dont l'offre ou les besoins correspondent aux vôtres.",
+ "37": "Exemple tiré de la démo",
+ "38": "<span class=\"example-label\">Vous cherchez</span> un partenaire d'entreposage en Asie du Sud-Est.",
+ "39": "<span class=\"example-label\">À proximité</span> Priya, Head of Partnerships chez un prestataire logistique. Son entreprise ouvre deux entrepôts près de Penang et cherche des clients en Europe.",
+ "40": "SEEON vous montre qu'elle est à proximité et pourquoi elle est pertinente. C'est vous qui décidez d'aller la voir.",
+ "41": "Essayer la démo interactive →",
+ "42": "Parlez-moi de votre prochain événement ou voyage →",
+ "43": "15 minutes en visio avec Elmar. Votre contexte, vos questions. Aucun discours commercial.",
+ "44": "SEEON est en développement. Les premiers déploiements avec des partenaires sont en préparation.",
+ "45": "Comment SEEON fonctionne",
+ "46": "<strong>Dans une application existante.</strong> Organisateurs d'événements, plateformes de voyage, entreprises et associations intègrent SEEON à l'application que leurs équipes utilisent déjà.",
+ "47": "<strong>Comme application autonome.</strong> Chacun peut utiliser SEEON seul, lors de n'importe quel voyage d'affaires.",
+ "48": "Vous décidez quand et où vous êtes visible. Aucun suivi, rien n'est stocké durablement.",
+ "49": "Où va SEEON",
+ "50": "Tout commence là où les professionnels se croisent de toute façon : dans le hall du salon. De là, SEEON les accompagne le soir à l'hôtel, en ville et jusqu'au prochain voyage. Partout où des personnes pertinentes sont proches les unes des autres, sans que personne n'ait à chercher."
 }

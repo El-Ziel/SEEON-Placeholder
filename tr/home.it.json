@@ -25,5 +25,21 @@
  "33": "SEEON per contesto",
  "toastSignal": "Ha trovato un segnale discreto.",
  "toastCloser": "Più vicino di quanto sembri.",
- "34": "Provi lei stesso: trovi i tre →"
+ "34": "Provi lei stesso: trovi i tre →",
+ "35": "In viaggio d'affari, il suo prossimo partner potrebbe essere a <span class=\"highlight-trigger\" id=\"thirty-trigger\">30 metri</span>: in fiera, nella lounge dell'aeroporto, in hotel.",
+ "36": "SEEON la aiuta a scoprire professionisti vicini che hanno scelto di essere visibili e la cui offerta o esigenza corrisponde alla sua.",
+ "37": "Esempio dalla demo",
+ "38": "<span class=\"example-label\">Lei cerca</span> un partner di magazzinaggio nel Sud-est asiatico.",
+ "39": "<span class=\"example-label\">Nelle vicinanze</span> Priya, Head of Partnerships presso un operatore logistico. La sua azienda apre due magazzini vicino a Penang e cerca clienti in Europa.",
+ "40": "SEEON le mostra che è vicina e perché è rilevante. Se avvicinarsi, lo decide lei.",
+ "41": "Provi la demo interattiva →",
+ "42": "Mi racconti del suo prossimo evento o viaggio →",
+ "43": "15 minuti in video con Elmar. Il suo contesto, le sue domande. Nessuna proposta commerciale.",
+ "44": "SEEON è in sviluppo. Le prime implementazioni con i partner sono in preparazione.",
+ "45": "Come funziona SEEON",
+ "46": "<strong>In un'app esistente.</strong> Organizzatori di eventi, piattaforme di viaggio, aziende e associazioni integrano SEEON nell'app che le loro persone già usano.",
+ "47": "<strong>Come app indipendente.</strong> Chiunque può usare SEEON da solo, in qualsiasi viaggio d'affari.",
+ "48": "Lei decide quando e dove essere visibile. Nessun tracciamento, nulla viene memorizzato in modo permanente.",
+ "49": "Dove va SEEON",
+ "50": "Comincia dove i professionisti si incontrano comunque: nel padiglione della fiera. Da lì SEEON li accompagna la sera in hotel, in città e nel viaggio successivo. Ovunque persone rilevanti siano vicine, senza che nessuno debba cercare."
 }

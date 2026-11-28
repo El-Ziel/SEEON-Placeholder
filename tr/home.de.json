@@ -25,5 +25,21 @@
  "33": "SEEON nach Einsatzbereich",
  "toastSignal": "Sie haben ein leises Signal gefunden.",
  "toastCloser": "Näher, als es aussieht.",
- "34": "Selbst ausprobieren: Finden Sie die drei →"
+ "34": "Selbst ausprobieren: Finden Sie die drei →",
+ "35": "Auf Geschäftsreise ist Ihr nächster Geschäftspartner vielleicht nur <span class=\"highlight-trigger\" id=\"thirty-trigger\">30 Meter entfernt</span>: auf der Messe, in der Flughafen-Lounge, im Hotel.",
+ "36": "SEEON zeigt Ihnen Menschen in Ihrer Nähe, die sich bewusst sichtbar gemacht haben und deren Angebot oder Bedarf zu Ihrem passt.",
+ "37": "Beispiel aus der Demo",
+ "38": "<span class=\"example-label\">Sie suchen</span> einen Lagerpartner in Südostasien.",
+ "39": "<span class=\"example-label\">In der Nähe</span> Priya, Head of Partnerships bei einem Logistikdienstleister. Ihr Unternehmen eröffnet zwei Lager bei Penang und sucht Kunden aus Europa.",
+ "40": "SEEON zeigt Ihnen, dass sie in der Nähe ist und warum sie relevant ist. Ob Sie hingehen, entscheiden Sie.",
+ "41": "Interaktive Demo ausprobieren →",
+ "42": "Erzählen Sie mir von Ihrer nächsten Veranstaltung oder Reise →",
+ "43": "15 Minuten per Video mit Elmar. Ihr Kontext, Ihre Fragen. Kein Verkaufsgespräch.",
+ "44": "SEEON ist in Entwicklung. Erste Einsätze mit Partnern sind in Vorbereitung.",
+ "45": "So läuft SEEON",
+ "46": "<strong>In einer bestehenden App.</strong> Veranstalter, Reiseplattformen, Unternehmen und Verbände bauen SEEON in die App ein, die ihre Leute ohnehin nutzen.",
+ "47": "<strong>Als eigene App.</strong> Jeder kann SEEON selbst nutzen, auf jeder Geschäftsreise.",
+ "48": "Sie entscheiden, wann und wo Sie sichtbar sind. Kein Tracking, nichts wird dauerhaft gespeichert.",
+ "49": "Wohin SEEON geht",
+ "50": "Es beginnt dort, wo sich Fachleute ohnehin begegnen: in der Messehalle. Von dort geht SEEON mit ihnen abends ins Hotel, in die Stadt und auf die nächste Reise. Überall, wo relevante Menschen einander nah sind, ohne dass jemand suchen muss."
 }

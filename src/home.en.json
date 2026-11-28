@@ -33,5 +33,21 @@
  "<strong>Kontakt</strong><br/> E-Mail: <a href=\"mailto:hello@seeon.io\">hello@seeon.io</a>",
  "Verantwortlich für den Inhalt dieser Website:<br/> Elmar Zimmermann, Anschrift wie oben.",
  "SEEON by context",
- "Try it yourself: find the three →"
+ "Try it yourself: find the three →",
+ "On a business trip, your next business partner could be <span class=\"highlight-trigger\" id=\"thirty-trigger\">30 metres away</span>: at a trade fair, in the airport lounge, in the hotel.",
+ "SEEON helps you discover nearby professionals who have chosen to be visible and whose offers or needs match yours.",
+ "Example from the demo",
+ "<span class=\"example-label\">You are looking for</span> a warehousing partner in Southeast Asia.",
+ "<span class=\"example-label\">Nearby</span> Priya, Head of Partnerships at a logistics provider. Her company is opening two warehouses near Penang and is looking for customers from Europe.",
+ "SEEON shows you that she is nearby and why she is relevant. Whether you walk over is up to you.",
+ "Try the interactive demo →",
+ "Tell me about your next event or trip →",
+ "15 minutes on video with Elmar. Your context, your questions. No sales pitch.",
+ "SEEON is in development. First deployments with partners are being prepared.",
+ "How SEEON runs",
+ "<strong>In an existing app.</strong> Event organisers, travel platforms, companies and associations add SEEON to the app their people already use.",
+ "<strong>As a standalone app.</strong> Anyone can use SEEON on their own, on any business trip.",
+ "You decide when and where you are visible. No tracking, nothing stored permanently.",
+ "Where SEEON is heading",
+ "It starts where professionals meet anyway: in the trade fair hall. From there SEEON goes with them to the hotel in the evening, into the city and on to the next trip. Wherever relevant people are close to each other, without anyone having to search."
 ]
