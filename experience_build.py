@@ -1,11 +1,24 @@
 #!/usr/bin/env python3
 """Builds seeon.io/experience/ (EN) and /de/experience/ (DE). Engine: experience/game.js, texts: experience/data.{lang}.js."""
-import os
+import os, json, subprocess, html as H
+def first_scene(lang):
+    js = subprocess.run(['node','-e',"global.window={};require(process.argv[1]);const s=Object.values(window.EXP_SCENES)[0];console.log(JSON.stringify({where:s.where,title:s.title,you:s.you}))", os.path.join(SITE,'experience',f'data.{lang}.js')],capture_output=True,text=True,check=True).stdout
+    return json.loads(js)
+def jsonld(lang, url, title, desc):
+    home = 'https://seeon.io/' if lang=='en' else f'https://seeon.io/{lang}/'
+    name = 'Interactive demo' if lang=='en' else 'Interaktive Demo'
+    return json.dumps({"@context":"https://schema.org","@graph":[
+      {"@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":lang,
+       "isPartOf":{"@id":"https://seeon.io/#website"},"publisher":{"@id":"https://seeon.io/#organization"},"breadcrumb":{"@id":url+"#breadcrumb"}},
+      {"@type":"BreadcrumbList","@id":url+"#breadcrumb","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"SEEON","item":home},{"@type":"ListItem","position":2,"name":name,"item":url}]},
+      {"@type":"Organization","@id":"https://seeon.io/#organization","name":"SEEON","url":"https://seeon.io/"},
+      {"@type":"WebSite","@id":"https://seeon.io/#website","url":"https://seeon.io/","name":"SEEON"}]},ensure_ascii=False)
 SITE = '/home/claude/seeon-placeholder'
 BOOK = 'https://calendar.app.google/QthHi7N7QSBMn5Ym6'
 S = {
  'en': dict(path='/experience/', home='/', locale='en_GB', privacy='/privacy/#en',
-   title='Experience SEEON | Find the three',
+   title='Interactive Demo: Find the Three | SEEON',
    desc='An illustrative simulation: twenty professionals around you at a trade fair, in a lounge, a hotel lobby or a train. Three of them matter. Find them.',
    ogt='Experience SEEON: twenty people around you, three of them matter',
    sim='Illustrative simulation. Not the live product. All people and stories are fictional.',
@@ -17,7 +30,7 @@ S = {
    back='seeon.io', cookies='Cookie settings', priv='Privacy', imp='Imprint',
    alt='Top-down view of a trade fair hall with twenty people. Three of them matter.'),
  'de': dict(path='/de/experience/', home='/de/', locale='de_DE', privacy='/privacy/#de',
-   title='SEEON erleben | Finden Sie die drei',
+   title='Interaktive Demo: Finden Sie die drei | SEEON',
    desc='Eine anschauliche Simulation: zwanzig Menschen um Sie herum, auf einer Messe, in einer Lounge, einer Hotellobby oder im Zug. Drei davon zählen. Finden Sie sie.',
    ogt='SEEON erleben: zwanzig Menschen um Sie herum, drei davon zählen',
    sim='Anschauliche Simulation. Nicht das fertige Produkt. Alle Personen und Geschichten sind erfunden.',
@@ -33,6 +46,8 @@ CSS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'experience.
 
 def page(lang):
     t = S[lang]; url = 'https://seeon.io' + t['path']
+    fs = first_scene(lang); E = lambda x: H.escape(x, quote=False)
+    ld = jsonld(lang, url, t['title'], t['desc'])
     alts = ''.join(f'<link rel="alternate" hreflang="{l}" href="https://seeon.io{S[l]["path"]}">' for l in S) + \
         f'<link rel="alternate" hreflang="x-default" href="https://seeon.io{S["en"]["path"]}">'
     sw = ' · '.join((f'<a href="{S[l]["path"]}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if l == lang else '') + f'>{l.upper()}</a>') for l in S)
@@ -56,6 +71,7 @@ def page(lang):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@700&display=swap">
 <style>{CSS}</style>
+<script type="application/ld+json">{ld}</script>
 <script src="/consent.js?v=4" defer></script>
 </head>
 <body>
@@ -66,13 +82,13 @@ def page(lang):
   </header>
   <p class="sim">{t['sim']}</p>
   <nav class="tabs" role="tablist" aria-label="{t['scenes']}" id="tabs"></nav>
-  <p class="where" id="where"></p>
-  <h1 id="title"></h1>
+  <p class="where" id="where">{E(fs['where'])}</p>
+  <h1 id="title">{E(fs['title'])}</h1>
   <p class="lead">{t['lead']}</p>
   <div class="you" aria-label="{t['profile']}">
-    <b>{t['you']}</b><span id="youWho"></span>
-    <b>{t['offer']}</b><span id="youOffer"></span>
-    <b>{t['look']}</b><span id="youLook"></span>
+    <b>{t['you']}</b><span id="youWho">{E(fs['you'][0])}</span>
+    <b>{t['offer']}</b><span id="youOffer">{E(fs['you'][1])}</span>
+    <b>{t['look']}</b><span id="youLook">{E(fs['you'][2])}</span>
   </div>
   <div class="hud" aria-live="polite">
     <span>{t['found']} <strong id="found">0</strong> {t['of3']}</span>

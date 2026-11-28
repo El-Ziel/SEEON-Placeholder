@@ -4,10 +4,10 @@ import os, re, json, html
 from faq_content import FAQ
 SITE='/home/claude/seeon-placeholder'
 BOOK='https://calendar.app.google/QthHi7N7QSBMn5Ym6'
-S={'en':dict(path='/faq/',home='/',locale='en_GB',privacy='/privacy/#en',title='FAQ | SEEON',h1='Frequently asked questions',
+S={'en':dict(path='/faq/',home='/',locale='en_GB',privacy='/privacy/#en',title='SEEON FAQ: Visibility, Privacy and Data',h1='Frequently asked questions',
   lead='What SEEON is, what it is not, and what happens to your data.',desc='Questions and answers about SEEON: how it works on business trips and at events, who can see you, and what happens to your data.',
   more='Your question is not here?',book='Book a 15-minute call →',topbook='Book a call →',priv='Privacy',imp='Imprint',cookies='Cookie settings',exp='Try it yourself →'),
- 'de':dict(path='/de/faq/',home='/de/',locale='de_DE',privacy='/privacy/#de',title='Häufige Fragen | SEEON',h1='Häufige Fragen',
+ 'de':dict(path='/de/faq/',home='/de/',locale='de_DE',privacy='/privacy/#de',title='Häufige Fragen zu SEEON: Sichtbarkeit und Datenschutz',h1='Häufige Fragen',
   lead='Was SEEON ist, was es nicht ist und was mit Ihren Daten passiert.',desc='Fragen und Antworten zu SEEON: wie es auf Geschäftsreisen und Veranstaltungen funktioniert, wer Sie sieht und was mit Ihren Daten passiert.',
   more='Ihre Frage ist nicht dabei?',book='15-Minuten-Call buchen →',topbook='Call buchen →',priv='Datenschutz',imp='Impressum',cookies='Cookie-Einstellungen',exp='Selbst ausprobieren →')}
 CSS='''
@@ -51,7 +51,14 @@ def page(lang):
         for q,a in qs:
             body+=f'<details><summary>{q}</summary><p>{a}</p></details>\n'
             ld.append({"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":strip(a)}})
-    jsonld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","inLanguage":lang,"mainEntity":ld},ensure_ascii=False)
+    home='https://seeon.io/' if lang=='en' else f'https://seeon.io/{lang}/'
+    jsonld=json.dumps({"@context":"https://schema.org","@graph":[
+      {"@type":"FAQPage","@id":url+"#faq","url":url,"name":t['title'],"inLanguage":lang,"mainEntity":ld,
+       "isPartOf":{"@id":"https://seeon.io/#website"},"publisher":{"@id":"https://seeon.io/#organization"},"breadcrumb":{"@id":url+"#breadcrumb"}},
+      {"@type":"BreadcrumbList","@id":url+"#breadcrumb","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"SEEON","item":home},{"@type":"ListItem","position":2,"name":"FAQ","item":url}]},
+      {"@type":"Organization","@id":"https://seeon.io/#organization","name":"SEEON","url":"https://seeon.io/"},
+      {"@type":"WebSite","@id":"https://seeon.io/#website","url":"https://seeon.io/","name":"SEEON"}]},ensure_ascii=False)
     exp='/experience/' if lang=='en' else '/de/experience/'
     return f'''<!DOCTYPE html>
 <html lang="{lang}">

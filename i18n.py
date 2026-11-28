@@ -137,6 +137,12 @@ def add_chrome(s, lang, page):
     for el in s.select('a.faq-link'): el.decompose()
     faq = BeautifulSoup(f'<a class="faq-link" data-noi18n href="{"/de/faq/" if lang == "de" else "/faq/"}">FAQ</a>', 'html.parser')
     menu = BeautifulSoup(menu_html(lang, page), 'html.parser')
+    # Structured data (schema.org JSON-LD), idempotent
+    import seo_meta
+    for el in s.select('script#seo-jsonld'): el.decompose()
+    js = s.new_tag('script', id='seo-jsonld', type='application/ld+json')
+    js.string = seo_meta.graph(lang, page, 'https://seeon.io' + url(lang, page), title, desc)
+    s.head.append(js)
     if page == 'home':
         sw = s.select_one('.lang-switcher')
         for b in sw.select('.lang-btn'): b.decompose()
