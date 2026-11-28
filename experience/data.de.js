@@ -121,7 +121,7 @@ window.EXP_UI = {
   already:"Sie haben schon Kontakte ausgetauscht.",
   hit:"Das ist einer der drei. Sie tauschen Kontakte aus und verabreden sich für später.",
   rAll:(t,h)=>"Sie haben alle drei gefunden. Nach "+t+" und "+h+" Geschichten.",
-  rNone:"Sie haben alle drei verpasst. So geht es den meisten.",
+  rNone:"Sie haben alle drei verpasst.",
   rSome:f=>"Sie haben "+f+" von 3 gefunden. Die anderen waren auch ganz in der Nähe.",
   stats:(h,t,n)=>"Sie haben "+h+" von 20 Geschichten gehört und mit "+n+" "+(n===1?"Person":"Personen")+" gesprochen. Zeit: "+t+".",
   foundP:p=>"Gefunden.",

@@ -121,7 +121,7 @@ window.EXP_UI = {
   already:"You already swapped contacts.",
   hit:"That is one. You swap contacts and agree to follow up.",
   rAll:(t,h)=>"You found all three. It took you "+t+" and "+h+" stories.",
-  rNone:"You missed all three. Most people do.",
+  rNone:"You missed all three.",
   rSome:f=>"You found "+f+" of 3. The others were right there too.",
   stats:(h,t,n)=>"You listened to "+h+" of 20 stories in "+t+" and talked to "+n+" "+(n===1?"person":"people")+".",
   foundP:p=>"You found "+(p.g||"them")+".",
