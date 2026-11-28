@@ -230,19 +230,6 @@
       margin: 36px 0 32px 0;
     }
 
-    .example-card { margin: 8px 0 30px; padding: 18px 20px; max-width: 640px; border: 1px solid rgba(64,94,141,.35); border-left: 4px solid #405e8d; border-radius: 6px; background: rgba(244,245,248,.92); }
-    .example-card p { margin: 0 0 8px; font-size: 1rem; line-height: 1.55; color: var(--text); }
-    .example-card .example-tag { font-size: .75rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #405e8d; margin-bottom: 10px; }
-    .example-card .example-label { display: block; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
-    .example-card .example-note { margin: 12px 0 0; color: var(--muted); font-size: .95rem; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-    .cta-button.secondary { background: transparent; color: var(--text); border: 1px solid rgba(17,17,17,.22); box-shadow: none; }
-    .cta-button.secondary:hover { background: rgba(17,17,17,.04); }
-    .home-block { margin: 44px 0 8px; max-width: 700px; }
-    .home-block h2 { margin: 0 0 14px; font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.25; color: var(--text); }
-    .two-ways { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 12px; }
-    .two-ways li { padding: 14px 16px; border: 1px solid rgba(17,17,17,.12); border-radius: 6px; background: rgba(255,255,255,.9); color: var(--muted); line-height: 1.6; }
-    .two-ways li strong { color: var(--text); }
     .cta-container {
       margin: 32px 0 40px 0;
     }
@@ -534,34 +521,30 @@ h1,h2,h3{text-wrap:balance}
 <div class="logo" id="logo-trigger" title="SEEON">SEEON</div>
 <div class="eyebrow" id="txt-eyebrow">Professional Proximity Infrastructure for Business Travel</div>
 <h1 id="txt-h1">The right people are often in the same place. They just do not know it.</h1>
-<p class="lead-story" id="txt-lead-story">On a business trip, your next business partner could be <span class="highlight-trigger" id="thirty-trigger">30 metres away</span>: at a trade fair, in the airport lounge, in the hotel.</p>
-<p class="lead" id="txt-lead-1">SEEON helps you discover nearby professionals who have chosen to be visible and whose offers or needs match yours.</p>
-<div class="example-card">
-<p class="example-tag">Example from the demo</p>
-<p class="example-row"><span class="example-label">You are looking for</span> a warehousing partner in Southeast Asia.</p>
-<p class="example-row"><span class="example-label">Nearby</span> Priya, Head of Partnerships at a logistics provider. Her company is opening two warehouses near Penang and is looking for customers from Europe.</p>
-<p class="example-note">SEEON shows you that she is nearby and why she is relevant. Whether you walk over is up to you.</p>
-</div>
-<div class="cta-container">
-<div class="cta-row">
-<a class="cta-button" href="/experience/" id="txt-cta-demo">Try the interactive demo →</a>
-<a class="cta-button secondary" href="https://calendar.app.google/QthHi7N7QSBMn5Ym6" id="txt-cta-btn" target="_blank">Tell me about your next event or trip →</a>
-</div>
-<span class="cta-subtext" id="txt-cta-sub">15 minutes on video with Elmar. Your context, your questions. No sales pitch.</span>
-</div>
-<p class="proof" id="txt-proof">SEEON is in development. First deployments with partners are being prepared.</p>
-<section class="home-block">
-<h2>How SEEON runs</h2>
-<ul class="two-ways">
-<li><strong>In an existing app.</strong> Event organisers, travel platforms, companies and associations add SEEON to the app their people already use.</li>
-<li><strong>As a standalone app.</strong> Anyone can use SEEON on their own, on any business trip.</li>
+<p class="lead-story" id="txt-lead-story">
+          At a trade fair, in an airport, or at a high-profile conference, two hyper-relevant professionals can be just
+          <span class="highlight-trigger" id="thirty-trigger">30 metres apart</span>
+          without ever realizing it.
+        </p>
+<p class="lead" id="txt-lead-1">
+<strong>SEEON makes this invisible layer visible: non-invasively and at scale.</strong>
+</p>
+<p class="lead" id="txt-lead-2">
+          Our platform operates on a powerful dual architecture designed to maximize reach, engagement, and long-term value across entire business ecosystems.
+        </p>
+<ul class="benefits-list" id="txt-benefits">
+<li><strong>The B2B Integration Framework (SDK/API):</strong> No friction. Event organizers and corporate platforms embed SEEON directly into their existing official apps with just a few lines of code—instantly unlocking proximity networking for thousands of users on day one.</li>
+<li><strong>The Standalone Network Ecosystem:</strong> Seamlessly transition. When large-scale events drive high user density into a city, the dedicated SEEON app takes over. It connects professionals beyond the venue doors—in hotels, restaurants, and transit hubs—creating a localized urban network effect.</li>
+<li><strong>Enterprise-Grade Privacy:</strong> Built in Europe, fully decentralized, and strictly privacy-first by design. No public tracking, no data exposure.</li>
 </ul>
-<p class="lead">You decide when and where you are visible. No tracking, nothing stored permanently.</p>
-</section>
-<section class="home-block">
-<h2>Where SEEON is heading</h2>
-<p class="lead">It starts where professionals meet anyway: in the trade fair hall. From there SEEON goes with them to the hotel in the evening, into the city and on to the next trip. Wherever relevant people are close to each other, without anyone having to search.</p>
-</section>
+<div class="cta-container">
+<a class="cta-button" href="https://calendar.app.google/QthHi7N7QSBMn5Ym6" target="_blank">
+<span id="txt-cta-btn">Book a 15-minute call</span>
+<span style="font-weight: 300;">→</span>
+</a>
+<span class="cta-subtext" id="txt-cta-sub">Video call with Elmar, founder of SEEON. Your context, your questions. No sales pitch.</span>
+</div>
+<p class="proof" id="txt-proof">Built in Europe. Currently evaluating first deployments with industry partners.</p>
 <nav aria-label="SEEON by context" class="context-nav">
 <div class="context-title" id="txt-ctx-title">Explore SEEON by context</div>
 <div class="context-links">
@@ -893,7 +876,7 @@ h1,h2,h3{text-wrap:balance}
   </script>
 <script>
     document.addEventListener('click', function (e) {
-      var b = e.target.closest('a.cta-button[target], a.top-book');
+      var b = e.target.closest('a.cta-button, a.top-book');
       if (b && typeof gtag === 'function') gtag('event', 'click_booking', { page: location.pathname });
     });
     document.addEventListener('click', function (e) {
